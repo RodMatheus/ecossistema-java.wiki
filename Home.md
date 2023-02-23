@@ -9,3 +9,7 @@ Este é um projeto com finalidade educativa com o objetivo de estabelecer refer�
 * Postgres para bancos de dados
 * ELK (Elasticsearch/Logstash/Kibana) para Logs
 * Prometheus e Grafana para monitoramento
+
+# Keycloak 
+## O que é?
+Aqui descreverei tudo que é necessário para a configuração do nosso Authorization Server. Utilizaremos o Keycloak como solução para este ponto e toda a comunicação de segurança entre serviços deverá ser estabelecida utilizando o protocolo oAuth2.
