@@ -11,7 +11,7 @@ Este é um projeto com finalidade educativa com o objetivo de estabelecer refer�
 * Prometheus e Grafana para monitoramento
 
 # O projeto
-O repositório será dividido entre ferramentas comuns para o ecossistema que estarão na raiz e configuradas para que sua subida seja executada a partir de um Docker-compose e os nossos microsserviços, que terão também em suas pastas **_infra-local_** o mesmo padrão de configuração para que tenhamos tudo o que é necessário na subida do serviço.
+O repositório será dividido entre ferramentas comuns para o ecossistema que estarão na raiz e configuradas para que sua subida seja executada a partir de um Docker-compose e os nossos microsserviços, que terão também em suas pastas **_infra-local_** o mesmo padrão de configuração para que tenhamos tudo o que é necessário na subida do serviço. 
 Futuramente darei também a opção para que seja feita a subida de todos o serviços do ecossistema a partir do Compose na raiz, para que tenhamos o ambiente completo levantado de maneira simples e prática. Enquanto isso, serão apenas as ferramentas e após isso, cada serviço deverá ser levantado em sua IDE de preferência.
 
 ## Raiz
