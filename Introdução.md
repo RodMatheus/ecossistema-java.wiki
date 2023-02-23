@@ -1,9 +1,0 @@
-# Bem vindo ao repositório!
-
-Este é um projeto com finalidade educativa com o objetivo de estabelecer referências de implementação com novas tecnologias voltadas ao ambiente Java. A ideia é que tenhamos nele diversos microsserviços feitos tanto em Spring quanto Quarkus, juntamente com as soluções/ferramentas referência no mercado como:
-* Keycloak para oAuth2
-* Redis para cache
-* Kafka para filas
-* Postgres para bancos de dados
-* ELK para Logs
-* Prometheus e Grafana para monitoramento
