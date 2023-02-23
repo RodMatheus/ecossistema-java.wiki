@@ -1,1 +1,0 @@
-Aqui descreverei tudo que é necessário para a configuração do nosso Authorization Server. Utilizaremos o Keycloak como solução para este ponto e toda a comunicação de segurança entre serviços deverá ser estabelecida utilizando o protocolo oAuth2. 
