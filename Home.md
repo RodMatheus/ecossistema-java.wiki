@@ -14,4 +14,4 @@ Este é um projeto com finalidade educativa com o objetivo de estabelecer refer�
 ## O que é?
 É uma solução de Single-Sign On patrocinada pela [Red Hat](https://www.redhat.com/pt-br) e feito para trabalhar em conjunto com sua aplicação em implementações mais comuns de autenticação e de autorização.
 
-Aqui descreverei tudo que é necessário para a configuração do nosso Authorization Server. Utilizaremos o Keycloak como solução para este ponto e toda a comunicação de segurança entre serviços deverá ser estabelecida utilizando o protocolo oAuth2.
+Logo abaixo descreverei tudo que é necessário para a configuração do nosso Authorization Server. Utilizaremos o Keycloak como solução para este ponto e toda a comunicação de segurança entre serviços deverá ser estabelecida utilizando o protocolo oAuth2.
