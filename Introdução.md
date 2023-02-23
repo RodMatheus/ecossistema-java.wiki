@@ -5,5 +5,5 @@ Este √© um projeto com finalidade educativa com o objetivo de estabelecer refer√
 * Redis para cache
 * Kafka para filas
 * Postgres para bancos de dados
-* ELK para Logs
+* ELK (Elasticsearch/Logstash/Kibana) para Logs
 * Prometheus e Grafana para monitoramento
