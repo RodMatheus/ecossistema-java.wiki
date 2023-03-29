@@ -17,6 +17,13 @@ Futuramente darei também a opção para que seja feita a subida de todos o serv
 ## Raiz
 Aqui mostrarei quais ferramentas teremos em comum para todos os microsserviços e caso seja necessário a configuração dos mesmos.
 
-#### [Keycloak](https://www.keycloak.org/)
-##### O que é?
+### [Keycloak](https://www.keycloak.org/)
+#### O que é?
 É uma solução de Single-Sign On patrocinada pela [Red Hat](https://www.redhat.com/pt-br) e feito para trabalhar em conjunto com sua aplicação em implementações mais comuns de autenticação e de autorização. Utilizaremos o Keycloak como solução para estabelecermos segurança na comunicação entre serviços utilizando também o protocolo oAuth2.
+
+
+
+
+#### Infraestrutura local
+Caso execução da infra seja em ambiente linux, o seguinte comando deverá ser executado dentro da instalação linux seja ela nativa ou via WSL, seguindo a recomendação da documentação [documentação ](https://docs.sonarqube.org/9.8/setup-and-upgrade/configure-and-operate-a-server/environment-variables/#elasticsearch): `sysctl -w vm.max_map_count=262144`
+
